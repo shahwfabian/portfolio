@@ -25,6 +25,7 @@ export const nav = [
   { label: "Notes", href: "#notes" },
   { label: "Experience", href: "#experience" },
   { label: "Leadership", href: "#leadership" },
+  { label: "Skills", href: "#skills" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -65,6 +66,7 @@ export type Project = {
   survived: string;
   changed: string;
   links?: { label: string; href: string }[];
+  visual?: "alphaforge" | "regime" | "audri" | "nal";
 };
 
 export const projects: Project[] = [
@@ -82,6 +84,7 @@ export const projects: Project[] = [
     changed:
       "I stopped trusting a backtest until I'd tried to make it lie to me first.",
     links: [{ label: "GitHub", href: "https://github.com/shahwfabian/AlphaForge" }],
+    visual: "alphaforge",
   },
   {
     slug: "equity-regime-research",
@@ -103,21 +106,23 @@ export const projects: Project[] = [
         href: "https://www.researchgate.net/publication/406407559_Statistical_Evaluation_of_Momentum_Mean_Reversion_and_Regime_Dynamics_in_US_Equity_Markets_Working_Paper",
       },
     ],
+    visual: "regime",
   },
   {
-    slug: "alphalab-ai",
-    name: "AlphaLab AI",
-    type: "Statistical Research Copilot",
-    stack: ["Python", "Pandas", "SciPy", "Statsmodels", "Streamlit"],
+    slug: "audri",
+    name: "Audri",
+    type: "Multi-Agent Scholarship Writing Platform",
+    stack: ["Next.js", "React", "TypeScript", "Anthropic API", "Zustand", "Stripe"],
     question:
-      "Could a plain-language question turn into a real statistical workflow, instead of a paragraph that just sounds like one?",
+      "Could a scholarship essay stay genuinely personal — grounded in a real student's actual life, nothing invented — while taking under a minute instead of several hours to produce?",
     problem:
-      "Most \"AI for finance\" tools either oversimplify the statistics or hide behind a chatbot that sounds confident regardless of whether it's right.",
+      "Most students don't lose scholarships for lack of merit. They lose them for lack of time and craft, especially on the small local awards that are the least competitive but take just as long to research and write for.",
     survived:
-      "A tool that takes a question, runs the regression or hypothesis test it actually implies, and returns the fitted model — coefficients, p-values, confidence intervals — with a mock mode that works without an API key, so it never claims more certainty than it has.",
+      "A 14,000-line Next.js and TypeScript application with a four-stage, multi-agent AI workflow — funder research, prompt analysis, drafting, and refinement — built on a show-don't-tell methodology adapted from published admissions-essay craft. Student profile data is encrypted at rest with AES-256-GCM, and every session is authenticated with a signed, server-verified token.",
     changed:
-      "It made me think harder about what \"AI-powered\" should actually mean for a research tool: less certainty theater, more usable output.",
-    links: [{ label: "GitHub", href: "https://github.com/shahwfabian/alphalab-ai" }],
+      "The hard part was never getting the AI to write well. It was making sure it couldn't invent a moment that didn't happen, just because that would've made the essay better.",
+    links: [{ label: "GitHub", href: "https://github.com/shahwfabian/audri" }],
+    visual: "audri",
   },
   {
     slug: "nal-internal-tools",
@@ -132,6 +137,7 @@ export const projects: Project[] = [
       "Zero data loss across 72 workstation migrations. An internal tracking tool for 95 printers and network devices that cut lookup time from 15–20 minutes to under 2.",
     changed:
       "The bar for this kind of work isn't impressive — it's invisible. The best sign it's working is that nobody has to think about it.",
+    visual: "nal",
   },
 ];
 
@@ -216,6 +222,48 @@ export const leadership = {
     "Queen's Commonwealth Essay Competition 2023 — Silver Award",
     "Bangladesh National Mathematical Olympiad — Bronze Medal",
     "Dean's List, Eastern Illinois University",
+  ],
+};
+
+export const certifications = {
+  heading: "Certifications & Independent Study",
+  items: [
+    "WorldQuant University Applied Data Science Lab Certificate",
+    "Bloomberg Market Concepts (BMC)",
+    "Reinforcement Learning Lectures — David Silver (DeepMind)",
+    "Microsoft Certified: Power BI Data Analyst",
+    "CS231n: Deep Learning for Computer Vision (Stanford University)",
+  ],
+};
+
+export const skills = {
+  heading: "Skills",
+  groups: [
+    { label: "Programming", items: ["Python", "SQL", "C++"] },
+    {
+      label: "Libraries & Tools",
+      items: ["Pandas", "SQLite", "SciPy", "NumPy", "Git", "Power BI", "Streamlit", "Excel"],
+    },
+    {
+      label: "Concepts",
+      items: [
+        "Probability",
+        "Statistical Inference",
+        "Regression Analysis",
+        "Portfolio Analytics",
+        "Risk Analytics",
+        "Backtesting",
+      ],
+    },
+    {
+      label: "Languages",
+      items: [
+        "English (Fluent)",
+        "Bengali (Fluent)",
+        "Hindi (Conversational)",
+        "Urdu (Conversational)",
+      ],
+    },
   ],
 };
 

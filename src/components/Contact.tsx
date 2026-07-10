@@ -9,7 +9,7 @@ export function Contact() {
     <section id="contact" className="py-20">
       <Container>
         <Reveal>
-          <SectionHeading index="06" title={contact.heading} />
+          <SectionHeading index="07" title={contact.heading} />
         </Reveal>
         <Reveal className="max-w-xl">
           <p className="text-base leading-relaxed text-muted">{contact.blurb}</p>

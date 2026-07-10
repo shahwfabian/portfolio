@@ -1,4 +1,5 @@
 import type { Project } from "@/data/content";
+import { ProjectVisual } from "@/components/ProjectVisual";
 
 function Field({ label, text }: { label: string; text: string }) {
   return (
@@ -18,6 +19,8 @@ export function ProjectCard({ project }: { project: Project }) {
       <h3 className="mt-2 font-serif text-xl text-ink sm:text-2xl">
         {project.name}
       </h3>
+
+      {project.visual && <ProjectVisual visual={project.visual} />}
 
       <Field label="Question" text={project.question} />
       <Field label="Problem" text={project.problem} />
@@ -40,6 +43,12 @@ export function ProjectCard({ project }: { project: Project }) {
             {link.label}
           </a>
         ))}
+        <a
+          href="#contact"
+          className="text-xs text-signal underline decoration-signal/40 underline-offset-4 transition-colors hover:decoration-signal"
+        >
+          Contact for a walkthrough
+        </a>
       </div>
     </article>
   );

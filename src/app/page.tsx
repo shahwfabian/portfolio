@@ -7,6 +7,7 @@ import { Hero } from "@/components/Hero";
 import { Leadership } from "@/components/Leadership";
 import { Notes } from "@/components/Notes";
 import { Projects } from "@/components/Projects";
+import { SkillsCertifications } from "@/components/SkillsCertifications";
 
 export default function Home() {
   return (
@@ -22,6 +23,7 @@ export default function Home() {
         <Notes />
         <Experience />
         <Leadership />
+        <SkillsCertifications />
         <Contact />
       </main>
       <Footer />
